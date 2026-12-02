@@ -13,7 +13,7 @@ jobs:
           FTP_USER: ${{ secrets.FTP_USER }}
           FTP_PASS: ${{ secrets.FTP_PASS }}
         run: |
-          curl --ftp-pasv --ftp-create-dirs -T "files/blog/heic-vs-jpg/index.html" "ftp://$FTP_USER:$FTP_PASS@45.130.228.16/blog/heic-vs-jpg/index.html"
-          curl --ftp-pasv --ftp-create-dirs -T "files/blog/heic-vs-jpg/hero.jpg" "ftp://$FTP_USER:$FTP_PASS@45.130.228.16/blog/heic-vs-jpg/hero.jpg"
+          curl --ftp-pasv --ftp-create-dirs -T "files/blog/how-to-reduce-pdf-size-for-email/index.html" "ftp://$FTP_USER:$FTP_PASS@45.130.228.16/blog/how-to-reduce-pdf-size-for-email/index.html"
+          curl --ftp-pasv --ftp-create-dirs -T "files/blog/how-to-reduce-pdf-size-for-email/hero.jpg" "ftp://$FTP_USER:$FTP_PASS@45.130.228.16/blog/how-to-reduce-pdf-size-for-email/hero.jpg"
           curl --ftp-pasv -T "files/blog/index.html" "ftp://$FTP_USER:$FTP_PASS@45.130.228.16/blog/index.html"
           curl --ftp-pasv -T "files/sitemap.xml" "ftp://$FTP_USER:$FTP_PASS@45.130.228.16/sitemap.xml"
