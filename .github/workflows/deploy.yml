@@ -2,7 +2,6 @@ name: Deploy article files
 on:
   push:
     branches: [main]
-    paths: ['.github/workflows/deploy.yml']
   workflow_dispatch:
 jobs:
   deploy:
