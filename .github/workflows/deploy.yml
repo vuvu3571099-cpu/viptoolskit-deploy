@@ -18,3 +18,4 @@ jobs:
           curl --retry 4 --retry-delay 15 --connect-timeout 30 --ftp-pasv --ftp-create-dirs -T "files/blog/how-to-convert-pdf-to-text/hero.jpg" "ftp://$FTP_USER:$FTP_PASS@82.112.238.134/public_html/blog/how-to-convert-pdf-to-text/hero.jpg"
           curl --retry 4 --retry-delay 15 --connect-timeout 30 --ftp-pasv -T "files/blog/index.html" "ftp://$FTP_USER:$FTP_PASS@82.112.238.134/public_html/blog/index.html"
           curl --retry 4 --retry-delay 15 --connect-timeout 30 --ftp-pasv -T "files/sitemap.xml" "ftp://$FTP_USER:$FTP_PASS@82.112.238.134/public_html/sitemap.xml"
+# Deploy: how-to-convert-pdf-to-text
