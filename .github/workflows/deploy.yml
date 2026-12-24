@@ -1,4 +1,5 @@
 name: Deploy article files
+
 on:
   push:
     branches: [main]
@@ -20,3 +21,4 @@ jobs:
           curl --retry 4 --retry-delay 15 --connect-timeout 30 --ftp-pasv -T "files/sitemap.xml" "ftp://$FTP_USER:$FTP_PASS@82.112.238.134/public_html/sitemap.xml"
 # Deploy: how-to-convert-pdf-to-text
 # Deploy fix: how-to-convert-pdf-to-text 2026-12-15
+# Deploy: how-to-convert-pdf-to-text 2026-12-24
